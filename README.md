@@ -1,2 +1,2 @@
-# Ihsan10
+# ABSENSI SEKOLAH
 website HTML CSS JavaScript
