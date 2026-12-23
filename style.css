@@ -1,0 +1,154 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background: #0f766e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+nav {
+    background: #115e59;
+    padding: 15px;
+    text-align: center;
+}
+
+nav button {
+    background: white;
+    color: #115e59;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+nav button:hover {
+    background: #ccfbf1;
+}
+
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    min-height: 400px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #0f766e;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.card {
+    background: #ccfbf1;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card p {
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #0f766e;
+}
+
+input, select {
+    padding: 10px;
+    margin: 8px 4px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 15px;
+    background: #0f766e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px 2px;
+}
+
+button:hover {
+    background: #115e59;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: #0f766e;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f1f5f9;
+}
+
+.hidden {
+    display: none;
+}
+
+footer {
+    background: #115e59;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    main {
+        margin: 10px;
+        padding: 12px;
+        overflow-x: auto;
+    }
+
+    nav button {
+        padding: 8px 10px;
+    }
+
+    table {
+        min-width: 550px;
+    }
+
+    #formSiswa input {
+        width: 100%;
+        margin: 5px 0;
+    }
+}

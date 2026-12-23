@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Absensi Sekolah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SISTEM ABSENSI SEKOLAH</h1>
+        <p>Manajemen Kehadiran Siswa</p>
+    </header>
+
+    <nav>
+        <button onclick="showPage('dashboard')">Dashboard</button>
+        <button onclick="showPage('siswa')">Data Siswa</button>
+        <button onclick="showPage('absensi')">Absensi</button>
+        <button onclick="showPage('laporan')">Laporan</button>
+    </nav>
+
+    <main>
+        <!-- DASHBOARD -->
+        <section id="dashboard" class="page">
+            <h2>Dashboard</h2>
+            <p id="tanggal"></p>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>Total Siswa</h3>
+                    <p id="totalSiswa">0</p>
+                </div>
+                <div class="card">
+                    <h3>Hadir</h3>
+                    <p id="totalHadir">0</p>
+                </div>
+                <div class="card">
+                    <h3>Izin</h3>
+                    <p id="totalIzin">0</p>
+                </div>
+                <div class="card">
+                    <h3>Sakit</h3>
+                    <p id="totalSakit">0</p>
+                </div>
+                <div class="card">
+                    <h3>Alpa</h3>
+                    <p id="totalAlpa">0</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- DATA SISWA -->
+        <section id="siswa" class="page hidden">
+            <h2>Data Siswa</h2>
+
+            <form id="formSiswa">
+                <input type="text" id="nis" placeholder="Nomor Induk Siswa" required>
+                <input type="text" id="nama" placeholder="Nama Siswa" required>
+                <input type="text" id="kelas" placeholder="Kelas" required>
+                <button type="submit">Tambah Siswa</button>
+            </form>
+
+            <input type="text" id="cariSiswa" placeholder="Cari nama atau NIS...">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>NIS</th>
+                        <th>Nama</th>
+                        <th>Kelas</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelSiswa"></tbody>
+            </table>
+        </section>
+
+        <!-- ABSENSI -->
+        <section id="absensi" class="page hidden">
+            <h2>Absensi Siswa</h2>
+
+            <label for="tanggalAbsensi">Pilih tanggal:</label>
+            <input type="date" id="tanggal Absensi">
+
+            <button onclick="tampilkanAbsensi()">Tampilkan</button>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>NIS</th>
+                        <th>Nama</th>
+                        <th>Kelas</th>
+                        <th>Status Kehadiran</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelAbsensi"></tbody>
+            </table>
+
+            <button onclick="simpanAbsensi()">Simpan Absensi</button>
+        </section>
+
+        <!-- LAPORAN -->
+        <section id="laporan" class="page hidden">
+            <h2>Laporan Absensi</h2>
+
+            <label for="tanggalLaporan">Pilih tanggal laporan:</label>
+            <input type="date" id="tanggalLaporan">
+
+            <button onclick="tampilkanLaporan()">Cari Laporan</button>
+            <button onclick="window.print()">Cetak Laporan</button>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama</th>
+                        <th>Kelas</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelLaporan"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Sistem Absensi Sekolah</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
